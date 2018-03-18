@@ -1,0 +1,1 @@
+The jamp project aims to make scripts easily shareable.
